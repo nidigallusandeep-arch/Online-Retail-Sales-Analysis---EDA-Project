@@ -55,6 +55,3 @@ Analyze online retail sales data to identify sales trends, top-selling products,
 
 ## Conclusion
 The analysis provides valuable insights into customer behavior, product performance, and sales trends. These insights can help businesses improve marketing strategies, inventory management, and customer retention.
-
-## Author
-Sandeep Sharma
